@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+  color:rgb(245, 245, 246) ;
+}
+.app{
+  display: grid;
+  min-height:100vh;
+  background-color: #0093E9;
+  background-image: linear-gradient(to bottom, #12bfeb, #00cbec, #00d6eb, #00e1e6, #12ebde);
+}

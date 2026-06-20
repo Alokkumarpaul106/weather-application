@@ -1,0 +1,121 @@
+.weather {
+    place-self: center;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(0, 0, 0, 0.35); /* 'rgb()' ke 'rgba()' kora hoyeche opacity support-er jonne */
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.37);
+    border: 1px solid rgba(255,255,255,0.18);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.search-bar input {
+    height: 50px;
+    border: none;
+    outline: none; /* Input box select korle jeno kono kalo border na ase */
+    border-radius: 50px; /* Input bar ke icon-er moto golokar/rounded korar jonne 50px deya valo */
+    padding-left: 25px;
+    padding-right: 25px;
+    color: rgb(8, 8, 8);
+    background-color: aliceblue;
+    font-size: 18px;
+}
+
+.search-bar i {
+    width: 50px;
+    height: 50px; /* Width-er sathe Height-o 50px lagbe perfect circle-er jonno */
+    display: flex; /* Centering helper */
+    align-items: center; /* Centering helper */
+    justify-content: center; /* Centering helper */
+    font-size: 22px; /* Icon size ektu boro korar jonne (padding-er poriborte) */
+    border-radius: 50%;
+    background-color: aliceblue;
+    color: rgb(8, 8, 8); /* Icon-er color black korar jonne, naholay ager global text-white color pete pare */
+    cursor: pointer;
+}
+
+
+.weather_icon {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+/* তাপমাত্রা (25°) */
+.temperature {
+    font-size: 65px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+/* শহরের নাম (Dhaka,Bangladesh) */
+.location {
+    font-size: 22px;
+    margin-top: 5px;
+}
+
+/* আবহাওয়ার অবস্থা (Clear) */
+.condition {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* অনুভূতি (Feels Like 27°) */
+.feels-like {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.6);
+    margin-bottom: 25px; /* নিচের ডাটা সেকশন থেকে দূরত্ব */
+}
+
+/* নিচের পুরো ওয়েদার ডাটা কন্টেইনার */
+.weather-data {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+/* হিউমিডিটি এবং উইন্ড স্পিডের আইকন বক্স (.col) */
+.weather-data .col {
+    display: flex;
+    align-items: center;
+}
+
+/* কলামের ভেতরের আইকনগুলো */
+.weather-data .col i {
+    font-size: 35px;
+    color: aliceblue;
+}
+
+/* আপনার স্ট্রাকচারে থাকা আলাদা <p> এবং <div> টেক্সটগুলোর অ্যালাইনমেন্ট */
+.weather-data p {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.weather-data span {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.6);
+    display: block;
+}
+
+/* উইন্ড স্পিডের টেক্সট ডিভটিকে আইকনের পাশে সুন্দরভাবে বসানোর জন্য */
+.weather-data div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 10px; /* আইকন থেকে লেখার দূরত্ব */
+}
